@@ -36,9 +36,3 @@ A RESTful ASP.NET Core Web API that powers the Exam System platform. This backen
 
 ### 📊 Results & Scoring
 - Auto-correction for multiple-choice questions
-
-## Angular UI Repo
-git clone https://github.com/EbrahimShabann/ExamSystemUI.git
-
-## API Repo
-git clone https://github.com/EbrahimShabann/Exam-System-API.git
